@@ -1,13 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="148" height="36" viewBox="0 0 148 36" role="img" aria-label="Antigravity">
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Antigravity">
   <defs>
-    <linearGradient id="agGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#4285F4" />
-      <stop offset="50%" stop-color="#9B72CB" />
-      <stop offset="100%" stop-color="#D96570" />
+    <linearGradient id="agSpark" x1="15%" y1="15%" x2="85%" y2="85%">
+      <stop offset="0%" stop-color="#EA4335" />
+      <stop offset="33%" stop-color="#FBBC05" />
+      <stop offset="66%" stop-color="#34A853" />
+      <stop offset="100%" stop-color="#4285F4" />
     </linearGradient>
   </defs>
-  <rect x="4" y="4" width="142" height="30" rx="5" fill="none" stroke="#F5F2EB" stroke-opacity="0.35" stroke-width="1.2" />
-  <rect x="1" y="1" width="142" height="30" rx="5" fill="#0D0E12" stroke="#F5F2EB" stroke-width="1.4" />
-  <path d="M 20 7 C 20 12.2, 23.8 16, 29 16 C 23.8 16, 20 19.8, 20 25 C 20 19.8, 16.2 16, 11 16 C 16.2 16, 20 12.2, 20 7 Z" fill="url(#agGrad)" />
-  <text x="37" y="20.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8" fill="#F5F2EB">ANTIGRAVITY</text>
+  <path d="M 32 6 C 32 21.5, 42.5 32, 58 32 C 42.5 32, 32 42.5, 32 58 C 32 42.5, 21.5 32, 6 32 C 21.5 32, 32 21.5, 32 6 Z" fill="url(#agSpark)" />
 </svg>

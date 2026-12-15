@@ -2,13 +2,36 @@
 
 <img src="assets/designed-logo.svg" alt="DESIGNED" width="380" />
 
-<br />
+<br /><br />
 
-<a href="#install"><img src="assets/badges/antigravity.svg" alt="Antigravity" /></a>
-<a href="#install"><img src="assets/badges/claude-code.svg" alt="Claude Code" /></a>
-<a href="#install"><img src="assets/badges/codex.svg" alt="Codex" /></a>
-<a href="#install"><img src="assets/badges/cursor.svg" alt="Cursor" /></a>
-<a href="LICENSE"><img src="assets/badges/mit.svg" alt="MIT License" /></a>
+<table>
+  <tr>
+    <td align="center" width="120">
+      <a href="#install">
+        <img src="assets/badges/antigravity.svg" alt="Antigravity" width="44" height="44" /><br />
+        <sub><b>Antigravity</b></sub>
+      </a>
+    </td>
+    <td align="center" width="120">
+      <a href="#install">
+        <img src="assets/badges/claude.svg" alt="Claude" width="44" height="44" /><br />
+        <sub><b>Claude</b></sub>
+      </a>
+    </td>
+    <td align="center" width="120">
+      <a href="#install">
+        <img src="assets/badges/codex.svg" alt="Codex" width="44" height="44" /><br />
+        <sub><b>Codex</b></sub>
+      </a>
+    </td>
+    <td align="center" width="120">
+      <a href="#install">
+        <img src="assets/badges/cursor.svg" alt="Cursor" width="44" height="44" /><br />
+        <sub><b>Cursor</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>
 
 </div>
 
