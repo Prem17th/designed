@@ -14,7 +14,7 @@
 
 <br />
 
-**Designed** is a portable `SKILL.md` frontend design and engineering skill that transforms generic AI-generated React and Tailwind interfaces into clean, production-ready UIs. It splits your target component across four senior specialist personas (Product Designer, Design Architect, Director of Design, and Front-End Architect) and verifies their work through a final QA Gatekeeper—enforcing a 7-category anti-AI-slop rulebook, `oklch()` and `@container` discipline, safe dead-code pruning, and token-saving surgical diffs without creating unrequested files.
+**Designed** is a multi-agent frontend orchestrator packaged as a portable `SKILL.md` for AI coding agents. It assigns every UI task across four specialized agents—**Principal Product Designer**, **Design Architect**, **Director of Design**, and **Principal Front-End Architect**—and verifies their work through a final **QA Gatekeeper**. Together, they block generic AI-slop patterns, prune dead code, and output scoped surgical diffs instead of full rewrites, cutting token consumption while keeping your workspace free of extra files.
 
 ## Install
 
