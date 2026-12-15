@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="240 32 720 520" width="1200" height="620" role="img" aria-label="DESIGNED — Palette and Paintbrush Brushing Onto a Computer Monitor">
+  <defs>
+    
+    <pattern id="bgDots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#F5F2EB" fill-opacity="0.06" />
+    </pattern>
+
+    
+    <linearGradient id="paintSweep" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8AE5FF" />
+      <stop offset="35%" stop-color="#B7F068" />
+      <stop offset="72%" stop-color="#FFF066" />
+      <stop offset="100%" stop-color="#FFA6D6" />
+    </linearGradient>
+
+    
+    <linearGradient id="woodPalette" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAD996" />
+      <stop offset="60%" stop-color="#F1C26B" />
+      <stop offset="100%" stop-color="#DDA248" />
+    </linearGradient>
+
+    
+    <linearGradient id="bristleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5B454" />
+      <stop offset="100%" stop-color="#C97C28" />
+    </linearGradient>
+
+    
+    <filter id="paintGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    
+    <filter id="fgShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.65" />
+    </filter>
+  </defs>
+
+  
+
+
+  
+  
+  
+  <g transform="translate(310, 48)">
+    
+    <rect x="0" y="0" width="460" height="278" rx="16" fill="#121318" stroke="#3B3F4A" stroke-width="2.5" />
+    
+    <rect x="14" y="14" width="432" height="232" rx="8" fill="#090A0E" stroke="#22252E" stroke-width="1.5" />
+
+    
+    <circle cx="32" cy="29" r="4" fill="#FF5F56" opacity="0.8" />
+    <circle cx="46" cy="29" r="4" fill="#FFBD2E" opacity="0.8" />
+    <circle cx="60" cy="29" r="4" fill="#27C93F" opacity="0.8" />
+    <line x1="14" y1="43" x2="446" y2="43" stroke="#1B1E26" stroke-width="1.5" />
+
+    
+    <g opacity="0.7">
+      <rect x="30" y="60" width="90" height="10" rx="5" fill="#2B303D" />
+      <rect x="30" y="80" width="146" height="8" rx="4" fill="#1D212B" />
+      <rect x="30" y="96" width="122" height="8" rx="4" fill="#1D212B" />
+      <rect x="30" y="112" width="136" height="8" rx="4" fill="#1D212B" />
+
+      <rect x="30" y="136" width="148" height="54" rx="8" fill="#12151C" stroke="#272C38" stroke-width="1.5" />
+      <rect x="44" y="150" width="64" height="8" rx="4" fill="#323847" />
+      <rect x="44" y="166" width="102" height="7" rx="3.5" fill="#222631" />
+
+      <rect x="30" y="202" width="80" height="20" rx="6" fill="#1F2430" stroke="#363D4E" stroke-width="1.5" />
+    </g>
+
+    
+    
+    <path d="M 196 206
+             C 226 164, 272 132, 354 96
+             C 364 92, 370 104, 360 112
+             C 304 150, 260 184, 214 218
+             C 198 228, 186 218, 196 206 Z" fill="url(#paintSweep)" filter="url(#paintGlow)" />
+
+    
+    <path d="M 210 205 C 248 170, 294 138, 352 106" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.6" />
+
+    
+    <circle cx="230" cy="262" r="3.5" fill="#4A4F5C" />
+
+    
+    <path d="M 202 278 L 192 318 L 268 318 L 258 278 Z" fill="#14161C" stroke="#363A45" stroke-width="2" />
+    <rect x="154" y="318" width="152" height="11" rx="5.5" fill="#1C1F27" stroke="#454B59" stroke-width="2" />
+  </g>
+
+  
+  
+  
+  <g transform="translate(612, 166)" filter="url(#fgShadow)">
+    
+    <path d="M 118 44
+             C 52 44, 6 92, 12 156
+             C 18 218, 76 258, 152 254
+             C 214 250, 266 216, 266 168
+             C 266 134, 236 116, 206 118
+             C 182 120, 168 106, 164 84
+             C 160 58, 142 44, 118 44 Z
+             M 96 92
+             C 114 92, 128 106, 124 122
+             C 120 136, 102 140, 86 132
+             C 72 124, 74 92, 96 92 Z" fill="url(#woodPalette)" fill-rule="evenodd" stroke="#5C3A1D" stroke-width="6" stroke-linejoin="round" />
+
+    
+    <path d="M 116 54 C 60 54, 20 96, 24 152" fill="none" stroke="#FFF2D6" stroke-width="3" stroke-linecap="round" opacity="0.6" />
+
+    
+    <ellipse cx="52" cy="162" rx="18" ry="13" transform="rotate(-24 52 162)" fill="#B7F068" stroke="#5C3A1D" stroke-width="4" />
+
+    
+    <ellipse cx="94" cy="206" rx="17" ry="13" transform="rotate(12 94 206)" fill="#8AE5FF" stroke="#5C3A1D" stroke-width="4" />
+
+    
+    <ellipse cx="152" cy="218" rx="18" ry="12" transform="rotate(-6 152 218)" fill="#FFF066" stroke="#5C3A1D" stroke-width="4" />
+
+    
+    <ellipse cx="206" cy="196" rx="16" ry="13" transform="rotate(20 206 196)" fill="#FFA6D6" stroke="#5C3A1D" stroke-width="4" />
+  </g>
+
+  
+  
+  
+  
+  <g transform="translate(702, 194) rotate(-42)" filter="url(#fgShadow)">
+    
+    <path d="M -13 42 L 13 42 L 7 215 C 6 225, -6 225, -7 215 Z" fill="#E3A344" stroke="#5C3A1D" stroke-width="5.5" stroke-linejoin="round" />
+    
+    <line x1="-4" y1="52" x2="-2" y2="198" stroke="#FAD792" stroke-width="2.5" stroke-linecap="round" opacity="0.7" />
+
+    
+    <rect x="-15" y="6" width="30" height="36" rx="5" fill="#E4E4E7" stroke="#5C3A1D" stroke-width="5.5" />
+    <line x1="-13" y1="18" x2="13" y2="18" stroke="#71717A" stroke-width="2.5" />
+    <line x1="-13" y1="30" x2="13" y2="30" stroke="#71717A" stroke-width="2.5" />
+
+    
+    <path d="M -14 6
+             C -18 -14, -12 -36, 0 -56
+             C 12 -36, 18 -14, 14 6 Z" fill="url(#bristleGrad)" stroke="#5C3A1D" stroke-width="5.5" stroke-linejoin="round" />
+    
+    <path d="M -7 -32 C -4 -42, -1 -50, 0 -54 C 1 -50, 4 -42, 7 -32 C 2 -28, -2 -28, -7 -32 Z" fill="#FFA6D6" />
+  </g>
+
+  
+  
+  
+  <g transform="translate(264, 466)">
+    
+    <g transform="translate(0,0)">
+      <path d="M4,4 H56 V16 H68 V64 H56 V76 H4 Z M20,20 V60 H48 V20 Z" fill="transparent" stroke="#F5F2EB" stroke-width="2" transform="translate(5,5)" />
+      <path d="M0,0 H52 V12 H64 V60 H52 V72 H0 Z M16,16 V56 H44 V16 Z" fill="#F5F2EB" />
+    </g>
+    
+    <g transform="translate(88,0)">
+      <path d="M4,4 H64 V18 H20 V31 H52 V45 H20 V62 H64 V76 H4 Z" fill="transparent" stroke="#F5F2EB" stroke-width="2" transform="translate(5,5)" />
+      <path d="M0,0 H60 V14 H16 V27 H48 V41 H16 V58 H60 V72 H0 Z" fill="#F5F2EB" />
+    </g>
+    
+    <g transform="translate(172,0)">
+      <path d="M16,4 H64 V18 H20 V31 H52 V43 H64 V62 H52 V76 H4 V62 H48 V45 H16 V33 H4 V18 H16 Z" fill="transparent" stroke="#F5F2EB" stroke-width="2" transform="translate(5,5)" />
+      <path d="M12,0 H60 V14 H16 V27 H48 V39 H60 V58 H48 V72 H0 V58 H44 V41 H12 V29 H0 V14 H12 Z" fill="#F5F2EB" />
+    </g>
+    
+    <g transform="translate(256,0)">
+      <path d="M4,4 H52 V18 H36 V62 H52 V76 H4 V62 H20 V18 H4 Z" fill="transparent" stroke="#F5F2EB" stroke-width="2" transform="translate(5,5)" />
+      <path d="M0,0 H48 V14 H32 V58 H48 V72 H0 V58 H16 V14 H0 Z" fill="#F5F2EB" />
+    </g>
+    
+    <g transform="translate(328,0)">
+      <path d="M16,4 H64 V18 H20 V62 H48 V45 H34 V33 H64 V76 H16 V64 H4 V16 H16 Z" fill="transparent" stroke="#F5F2EB" stroke-width="2" transform="translate(5,5)" />
+      <path d="M12,0 H60 V14 H16 V58 H44 V41 H30 V29 H60 V72 H12 V60 H0 V12 H12 Z" fill="#F5F2EB" />
+    </g>
+    
+    <g transform="translate(416,0)">
+      <path d="M4,4 H20 V20 H32 V34 H44 V4 H60 V76 H44 V52 H32 V38 H20 V76 H4 Z" fill="transparent" stroke="#F5F2EB" stroke-width="2" transform="translate(5,5)" />
+      <path d="M0,0 H16 V16 H28 V30 H40 V0 H56 V72 H40 V48 H28 V34 H16 V72 H0 Z" fill="#F5F2EB" />
+    </g>
+    
+    <g transform="translate(500,0)">
+      <path d="M4,4 H64 V18 H20 V31 H52 V45 H20 V62 H64 V76 H4 Z" fill="transparent" stroke="#F5F2EB" stroke-width="2" transform="translate(5,5)" />
+      <path d="M0,0 H60 V14 H16 V27 H48 V41 H16 V58 H60 V72 H0 Z" fill="#F5F2EB" />
+    </g>
+    
+    <g transform="translate(584,0)">
+      <path d="M4,4 H56 V16 H68 V64 H56 V76 H4 Z M20,20 V60 H48 V20 Z" fill="transparent" stroke="#F5F2EB" stroke-width="2" transform="translate(5,5)" />
+      <path d="M0,0 H52 V12 H64 V60 H52 V72 H0 Z M16,16 V56 H44 V16 Z" fill="#F5F2EB" />
+    </g>
+  </g>
+</svg>
