@@ -18,23 +18,8 @@
 
 ## Install
 
-* **Antigravity (Workspace)**
-  ```bash
-  curl -fsSL --create-dirs https://raw.githubusercontent.com/Prem17th/designed/main/SKILL.md -o .agents/skills/designed/SKILL.md
-  ```
-* **Antigravity (Global)**
-  ```bash
-  curl -fsSL --create-dirs https://raw.githubusercontent.com/Prem17th/designed/main/SKILL.md -o ~/.gemini/antigravity/skills/designed/SKILL.md
-  ```
-* **Claude Code**
-  ```bash
-  curl -fsSL --create-dirs https://raw.githubusercontent.com/Prem17th/designed/main/SKILL.md -o .claude/skills/designed/SKILL.md
-  ```
-* **Codex CLI**
-  ```bash
-  curl -fsSL --create-dirs https://raw.githubusercontent.com/Prem17th/designed/main/SKILL.md -o .codex/skills/designed/SKILL.md
-  ```
-* **Cursor**
-  ```bash
-  curl -fsSL --create-dirs https://raw.githubusercontent.com/Prem17th/designed/main/SKILL.md -o .cursor/skills/designed/SKILL.md
-  ```
+Works on **Windows, macOS, and Linux** for **Antigravity**, **Claude Code**, **Codex**, and **Cursor**:
+
+```bash
+npx skills add Prem17th/designed -y
+```
