@@ -2,13 +2,13 @@
 
 <img src="assets/designed-logo.svg" alt="DESIGNED" width="380" />
 
-<br />
+<br /><br />
 
-[![Google Gemini](https://img.shields.io/badge/Antigravity-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)](#install)
-[![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)](#install)
-[![Codex](https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xMiAyLjVhNC41IDQuNSAwIDAgMSAzLjkgMi4yNSA0LjUgNC41IDAgMCAxIDQuMiA2LjIgNC41IDQuNSAwIDAgMS0yLjEgNi4xNSA0LjUgNC41IDAgMCAxLTYuMyAyLjA1IDQuNSA0LjUgMCAwIDEtNi4zLTIuMDUgNC41IDQuNSAwIDAgMS0yLjEtNi4xNSA0LjUgNC41IDAgMCAxIDQuMi02LjIgNC41IDQuNSAwIDAgMSAzLjktMi4yNXoiLz48cG9seWdvbiBwb2ludHM9IjEyLDggMTUuNSwxMCAxNS41LDE0IDEyLDE2IDguNSwxNCA4LjUsMTAiLz48bGluZSB4MT0iMTIiIHkyPSI4IiB4Mj0iMTIiIHkxPSIyLjUiLz48bGluZSB4MT0iMTUuNSIgeTE9IjEwIiB4Mj0iMjAuMiIgeTI9IjcuMyIvPjxsaW5lIHgxPSIxNS41IiB5MT0iMTQiIHgyPSIyMC4yIiB5Mj0iMTYuNyIvPjxsaW5lIHgxPSIxMiIgeTE9IjE2IiB4Mj0iMTIiIHkyPSIyMS41Ii8+PGxpbmUgeDE9IjguNSIgeTE9IjE0IiB4Mj0iMy44IiB5Mj0iMTYuNyIvPjxsaW5lIHgxPSI4LjUiIHkxPSIxMCIgeDI9IjMuOCIgeTI9IjcuMyIvPjwvc3ZnPg==&v=2)](#install)
-[![Cursor](https://img.shields.io/badge/Cursor-18181B?style=for-the-badge&logo=cursor&logoColor=white)](#install)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+[![Antigravity](https://img.shields.io/badge/Antigravity-8E75B2?style=flat&logo=googlegemini&logoColor=white)](#install)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=claude&logoColor=white)](#install)
+[![Codex](https://img.shields.io/badge/Codex-412991?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgY2xpcC1ydWxlPSJldmVub2RkIiBkPSJNMTIgMi4yYy0yLjIgMC00LjEgMS4zLTQuOSAzLjItMiAuNC0zLjYgMi0zLjggNC4xLTEuMyAxLjYtMS41IDMuOS0uNCA1LjcuMiAyLjEgMS43IDMuOCAzLjggNC4zIDEuNiAxLjUgMy45IDEuOCA1LjguOCAyLjEgMCA0LTEuNCA0LjYtMy40IDEuNy0xLjMgMi4zLTMuNiAxLjUtNS42LS40LTIuMS0yLjEtMy43LTQuMi00LjEtLS45LTEuMy0yLjQtMi4yLTQuNC0yLjJ6bTAgMi4yYzEuMiAwIDIuMy42IDIuOSAxLjZsLTUuOSAzLjR2LTIuNmMwLTEuMyAxLjEtMi40IDMtMi40em0tNS42IDMuNWMuMS0xLjIgMS0yLjIgMi4yLTIuNHY2LjhsLTIuMi0xLjNjLS43LS40LTEuMS0xLjEtMS0zLjF6bTEuMSAxMC4xYy0xLjItLjMtMi4xLTEuMy0yLjEtMi42bDUuOS0zLjR2Mi42YzAgMS4zLTEuMSAyLjQtMyAyLjQtLjMgMC0uNiAwLS44LS4xem02LjggMS40Yy0xLjIgMC0yLjMtLjYtMi45LTEuNmw1LjktMy40djIuNmMwIDEuMy0xLjEgMi40LTMgMi40em01LjYtMy41Yy0uMSAxLjItMSAyLjItMi4yIDIuNHYtNi44bDIuMiAxLjNjLjcuNCAxLjEgMS4xIDEgMy4xem0tMS4xLTEwLjFjMS4yLjMgMi4xIDEuMyAyLjEgMi42bC01LjkgMy40di0yLjZjMC0xLjMgMS4xLTIuNCAzLTIuNC4zIDAgLjYgMCAuOC4xem0tNi44IDMuOWwyLjYgMS41djNsLTIuNiAxLjUtMi42LTEuNXYtM2wyLjYtMS41eiIvPjwvc3ZnPg==&v=3)](#install)
+[![Cursor](https://img.shields.io/badge/Cursor-18181B?style=flat&logo=cursor&logoColor=white)](#install)
+[![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=flat)](LICENSE)
 
 </div>
 
