@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/designed-logo.svg" alt="DESIGNED" width="380" />
+<p align="center"><img src="assets/designed-logo.svg" alt="DESIGNED" width="380" /></p>
 
 <br /><br />
 
