@@ -2,36 +2,15 @@
 
 <img src="assets/designed-logo.svg" alt="DESIGNED" width="380" />
 
-<br /><br />
+<br />
 
-<table>
-  <tr>
-    <td align="center" width="120">
-      <a href="#install">
-        <img src="assets/badges/antigravity.svg" alt="Antigravity" width="44" height="44" /><br />
-        <sub><b>Antigravity</b></sub>
-      </a>
-    </td>
-    <td align="center" width="120">
-      <a href="#install">
-        <img src="assets/badges/claude.svg" alt="Claude" width="44" height="44" /><br />
-        <sub><b>Claude</b></sub>
-      </a>
-    </td>
-    <td align="center" width="120">
-      <a href="#install">
-        <img src="assets/badges/codex.svg" alt="Codex" width="44" height="44" /><br />
-        <sub><b>Codex</b></sub>
-      </a>
-    </td>
-    <td align="center" width="120">
-      <a href="#install">
-        <img src="assets/badges/cursor.svg" alt="Cursor" width="44" height="44" /><br />
-        <sub><b>Cursor</b></sub>
-      </a>
-    </td>
-  </tr>
-</table>
+[![Google Gemini](https://img.shields.io/badge/Antigravity-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)](#install)
+[![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)](#install)
+[![OpenAI](https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white)](#install)
+[![Cursor](https://img.shields.io/badge/Cursor-18181B?style=for-the-badge&logo=cursor&logoColor=white)](#install)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](#install)
+[![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](#install)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
 </div>
 
