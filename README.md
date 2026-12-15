@@ -4,11 +4,11 @@
 
 <br />
 
-[![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)](#install)
-[![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)](#install)
-[![Codex](https://img.shields.io/badge/Codex-10A37F?style=for-the-badge&logo=openai&logoColor=white)](#install)
-[![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)](#install)
-[![License: MIT](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](LICENSE)
+<a href="#install"><img src="assets/badges/antigravity.svg" alt="Antigravity" /></a>
+<a href="#install"><img src="assets/badges/claude-code.svg" alt="Claude Code" /></a>
+<a href="#install"><img src="assets/badges/codex.svg" alt="Codex" /></a>
+<a href="#install"><img src="assets/badges/cursor.svg" alt="Cursor" /></a>
+<a href="LICENSE"><img src="assets/badges/mit.svg" alt="MIT License" /></a>
 
 </div>
 

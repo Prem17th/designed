@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="36" viewBox="0 0 148 36" role="img" aria-label="Antigravity">
+  <defs>
+    <linearGradient id="agGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4285F4" />
+      <stop offset="50%" stop-color="#9B72CB" />
+      <stop offset="100%" stop-color="#D96570" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="142" height="30" rx="5" fill="none" stroke="#F5F2EB" stroke-opacity="0.35" stroke-width="1.2" />
+  <rect x="1" y="1" width="142" height="30" rx="5" fill="#0D0E12" stroke="#F5F2EB" stroke-width="1.4" />
+  <path d="M 20 7 C 20 12.2, 23.8 16, 29 16 C 23.8 16, 20 19.8, 20 25 C 20 19.8, 16.2 16, 11 16 C 16.2 16, 20 12.2, 20 7 Z" fill="url(#agGrad)" />
+  <text x="37" y="20.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8" fill="#F5F2EB">ANTIGRAVITY</text>
+</svg>

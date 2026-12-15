@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="36" viewBox="0 0 144 36" role="img" aria-label="Claude Code">
+  <rect x="4" y="4" width="138" height="30" rx="5" fill="none" stroke="#F5F2EB" stroke-opacity="0.35" stroke-width="1.2" />
+  <rect x="1" y="1" width="138" height="30" rx="5" fill="#0D0E12" stroke="#F5F2EB" stroke-width="1.4" />
+  <g stroke="#D97757" stroke-width="2" stroke-linecap="round">
+    <line x1="20" y1="8.5" x2="20" y2="23.5" />
+    <line x1="12.5" y1="16" x2="27.5" y2="16" />
+    <line x1="14.7" y1="10.7" x2="25.3" y2="21.3" />
+    <line x1="25.3" y1="10.7" x2="14.7" y2="21.3" />
+  </g>
+  <text x="35" y="20.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="0.8" fill="#F5F2EB">CLAUDE CODE</text>
+</svg>
